@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ameri Auto Group — Denver, CO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared.css" />
+  <style>
+    /* HERO */
+    .hero {
+      background: var(--black);
+      padding: 100px 7% 80px;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+    .hero-h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: clamp(52px, 8vw, 100px);
+      line-height: 0.92;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      margin-bottom: 28px;
+    }
+    .hero-h1 .gold { color: var(--gold); }
+    .hero-desc {
+      font-size: 16px;
+      color: #7a7a7a;
+      max-width: 500px;
+      margin: 0 auto 56px;
+      line-height: 1.7;
+    }
+
+    /* DIVISION CARDS */
+    .divisions {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--border);
+      margin: 0 7%;
+      margin-top: -1px;
+    }
+    .division-card {
+      padding: 40px 28px 36px;
+      border-right: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--black);
+      display: block;
+      transition: background 0.2s;
+      position: relative;
+    }
+    .division-card:last-child { border-right: none; }
+    .division-card:hover { background: var(--light); }
+    .division-card:hover .division-arrow { color: var(--gold); }
+    .division-color-bar {
+      height: 3px;
+      width: 40px;
+      background: var(--gold);
+      margin-bottom: 22px;
+    }
+    .division-label {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .division-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--black);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .division-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .division-arrow {
+      font-size: 18px;
+      color: var(--border);
+      transition: color 0.2s;
+    }
+
+    /* WHY US */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+    }
+    .why-item {
+      background: var(--white);
+      padding: 36px 30px;
+    }
+    .why-icon {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .why-icon svg { width: 18px; height: 18px; stroke: var(--gold); stroke-width: 1.5; fill: none; }
+    .why-title { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .why-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    @media (max-width: 900px) {
+      .divisions { grid-template-columns: 1fr 1fr; margin: 0 5%; }
+      .division-card:nth-child(2) { border-right: none; }
+      .division-card:nth-child(3) { border-right: 1px solid var(--border); border-top: 1px solid var(--border); }
+      .division-card:nth-child(4) { border-right: none; border-top: 1px solid var(--border); }
+      .why-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .divisions { grid-template-columns: 1fr; margin: 0 5%; }
+      .division-card { border-right: none !important; border-bottom: 1px solid var(--border); }
+      .hero { padding: 60px 5% 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">AMERI<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="junk-cars.html">Junk Cars</a></li>
+      <li><a href="car-dealer.html">Car Dealer</a></li>
+      <li><a href="auto-shop.html">Auto Shop</a></li>
+      <li><a href="mechanic.html">Mechanic</a></li>
+    </ul>
+    <a href="tel:+17204045561" class="nav-cta">+1 (720) 404-5561</a>
+  </nav>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Denver's Full-Service Auto Group · 8100 E Colfax Ave</p>
+    <h1 class="hero-h1">
+      One address.<br>
+      <span class="gold">Four businesses.</span>
+    </h1>
+    <p class="hero-desc">
+      Whether you're selling a junk car, buying a used one, or need your vehicle serviced — Ameri handles it all. Choose your destination below.
+    </p>
+  </section>
+
+  <div class="divisions">
+    <a href="junk-cars.html" class="division-card">
+      <div class="division-color-bar"></div>
+      <div class="division-label">Division 01</div>
+      <div class="division-name">Junk Car Buying</div>
+      <div class="division-desc">We pay instant cash for any car — running or not, any condition.</div>
+      <div class="division-arrow">→</div>
+    </a>
+    <a href="car-dealer.html" class="division-card">
+      <div class="division-color-bar"></div>
+      <div class="division-label">Division 02</div>
+      <div class="division-name">Car Dealership</div>
+      <div class="division-desc">Quality used vehicles, inspected and priced fairly. Browse our lot.</div>
+      <div class="division-arrow">→</div>
+    </a>
+    <a href="auto-shop.html" class="division-card">
+      <div class="division-color-bar"></div>
+      <div class="division-label">Division 03</div>
+      <div class="division-name">Auto Shop</div>
+      <div class="division-desc">Oil changes, brakes, tires, diagnostics — no appointment needed.</div>
+      <div class="division-arrow">→</div>
+    </a>
+    <a href="mechanic.html" class="division-card">
+      <div class="division-color-bar"></div>
+      <div class="division-label">Division 04</div>
+      <div class="division-name">Mechanic Shop</div>
+      <div class="division-desc">Full mechanical repairs, engine work, and complex diagnostics.</div>
+      <div class="division-arrow">→</div>
+    </a>
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Why Ameri</div>
+        <h2 class="section-h2">Built on trust,<br>not upsells.</h2>
+      </div>
+      <p class="section-sub">We've been on East Colfax for nearly two decades. Our reputation is our business.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div class="why-title">Honest pricing</div>
+        <div class="why-desc">We quote before we touch anything. No hidden fees, no surprise charges at pickup.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+        <div class="why-title">Fast turnaround</div>
+        <div class="why-desc">Most oil changes, brakes, and diagnostics are done same day. Cash offers on junk cars in minutes.</div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="why-title">18 years in Denver</div>
+        <div class="why-desc">We're not a chain. We're a local shop that's built relationships with thousands of Denver drivers.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-bar">
+    <div>
+      <h2 class="cta-h2">Not sure where to start?<br>Just call us.</h2>
+      <p class="cta-sub">We'll point you to the right service in under a minute.</p>
+    </div>
+    <div class="cta-right">
+      <a href="tel:+17204045561" class="cta-phone">+1 (720) 404-5561</a>
+      <div class="cta-address">8100 East Colfax Avenue, Denver, CO<br>Mon – Sat &nbsp;·&nbsp; 8:00 AM – 6:00 PM</div>
+      <a href="tel:+17204045561" class="btn-gold">Call Now</a>
+    </div>
+  </div>
+
+  <footer>
+    <div>
+      <div class="footer-logo">AMERI<span>.</span></div>
+      <p class="footer-tagline">Denver's full-service auto group — buying, selling, and servicing vehicles since 2006. Located at 8100 East Colfax Avenue.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Our Divisions</div>
+      <ul class="footer-links">
+        <li><a href="junk-cars.html">Junk Car Buying</a></li>
+        <li><a href="car-dealer.html">Car Dealership</a></li>
+        <li><a href="auto-shop.html">Auto Shop</a></li>
+        <li><a href="mechanic.html">Mechanic Shop</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="junk-cars.html">Get a cash offer</a></li>
+        <li><a href="auto-shop.html">Book a service</a></li>
+        <li><a href="car-dealer.html">View inventory</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <div class="footer-contact-line"><a href="tel:+17204045561">+1 (720) 404-5561</a></div>
+      <div class="footer-contact-line">8100 East Colfax Avenue<br>Denver, Colorado</div>
+      <div class="footer-contact-line">Mon – Sat &nbsp; 8:00 AM – 6:00 PM</div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">© 2026 Ameri Auto Group · Denver, CO</span>
+    <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+
+</body>
+</html>
